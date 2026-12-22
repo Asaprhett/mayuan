@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>红源·新生</title>
+  <meta name="description" content="马克思主义基本原理概论实践教学作品">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ 固定顶部导航 ============ -->
+  <header class="nav transparent" id="nav">
+    <a class="brand" href="#home">红源·新生</a>
+    <button class="nav-toggle" aria-label="展开菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active">首页</a></li>
+      <li><a href="#about" class="nav-link">作品说明</a></li>
+      <li><a href="#theory" class="nav-link">理论脉络</a></li>
+      <li><a href="#shanghai" class="nav-link">上海印记</a></li>
+      <li><a href="#news" class="nav-link">时政链接</a></li>
+    </ul>
+  </header>
+
+  <main>
+
+    <!-- ============================================================ -->
+    <!-- 第 1 屏：首页（全屏视频背景）                                  -->
+    <!-- ============================================================ -->
+    <section id="home" class="screen hero">
+      <div class="hero-media">
+        <!-- 视频占位：深红渐变背景，视频未加载时兜底显示（位于 video 下层） -->
+        <div class="hero-video hero-fallback" aria-hidden="true"></div>
+        <!-- 视频背景：muted + autoplay + loop + playsinline，无控件，字幕已烧录 -->
+        <video class="hero-video" autoplay muted loop playsinline>
+          <source src="movie.mp4" type="video/mp4">
+        </video>
+        <!-- 深上浅下暗色渐变遮罩：顶部压标题，底部不压字幕 -->
+        <div class="hero-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-kicker">马克思主义基本原理概论 · 实践教学作品</p>
+        <h1 class="hero-title">马克思主义中国化的历程</h1>
+        <p class="hero-copyright">COPYRIGHT © 谢昕辰 250206343B</p>
+      </div>
+
+      <a class="scroll-hint" href="#about" aria-label="向下滚动">
+        <span class="scroll-text">向下滚动</span>
+        <span class="scroll-arrow"></span>
+      </a>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- 第 2 屏：作品说明                                            -->
+    <!-- ============================================================ -->
+    <section id="about" class="screen about">
+      <div class="section-head reveal">
+        <h2 class="section-title">作品说明</h2>
+        <p class="section-sub">ABOUT THE WORK</p>
+      </div>
+
+      <div class="about-grid">
+        <!-- 左侧：创作说明主卡片 -->
+        <article class="card about-card reveal">
+          <h3 class="card-title">创作说明</h3>
+
+          <div class="about-block">
+            <h4>选题理由</h4>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;本作品以“上海红色基因传承与社会主义发展探究”为主题，采用作业规定的“虚拟建构”形式，做成一个专题展示网站。选择这一主题，是因为上海是党的诞生地、初心始发地和伟大建党精神孕育地，红色基因不是封存在纪念馆里的历史记忆，而是持续参与城市发展、民生改善与精神塑造的活的传统。网站以影像为引入、以理论脉络和上海地标为展开、以时政短评为现实落点，试图呈现这条从“红色起点”到“社会主义发展实践”的线索。</p>
+          </div>
+
+          <div class="about-block">
+            <h4>内容架构</h4>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;网站分五屏：首页（视频引入）、作品说明、理论脉络（6 个理论节点的时间轴）、上海印记（6 个红色地标的地图与图文）、时政链接（3 篇用理论看现实的短评）。五屏之间用固定导航连接，形成“影像引入—作品自述—理论线索—历史现场—现实关怀”的递进结构。上海红色基因的传承不只在“上海印记”一屏呈现，也贯穿于理论脉络的节点选择与时政短评的现实指向中。</p>
+          </div>
+
+          <div class="about-block">
+            <h4>运用的马克思主义观点方法</h4>
+            <ul class="method-list">
+              <li><strong>唯物史观：</strong>上海红色基因的传承不是观念自身的运动，而是植根于上海作为工业中心、工人运动大本营、党的诞生地的具体历史条件。网站“上海印记”一屏把理论进程放回城市空间与历史现场中理解；</li>
+              <li><strong>实践观：</strong>红色资源的价值不在于建筑本身，而在于它能否参与当代人的精神建构与城市发展实践。时政短评中关于红色文化活化的讨论，正是这一观点的应用；</li>
+              <li><strong>矛盾分析法：</strong>时政短评用主要矛盾与矛盾主要方面分析新质生产力与传统产业的关系，延续马克思主义中国化进程中“具体问题具体分析”的方法自觉；</li>
+              <li><strong>否定之否定：</strong>视频中白纸—白书—齿轮—星火—指纹—楼群—火箭的螺旋上升，与网站“历史—理论—现实”的递进结构互为呼应，呈现红色基因在当代的延续与转化。</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 右侧：章节文字提要折叠列表 -->
+        <div class="chapters reveal">
+          <h3 class="card-title">视频章节提要</h3>
+          <div class="chapter-list">
+            <details class="chapter">
+              <summary><span class="chapter-num">01</span><span class="chapter-name">第一章 思想起源</span></summary>
+              <div class="chapter-body"><p>一张白纸从红墙书架的隔板上被穿堂风掀起，飘落方格地面，又随镜头抬升化为联排建筑窗口里伏案写作的身影。纸的飘落与抬镜，把“思想从书斋中起身”这一抽象过程变成了可见的运动。红墙、黑窗、白纸三色构成全片最初的视觉基调。</p></div>
+            </details>
+
+            <details class="chapter">
+              <summary><span class="chapter-num">02</span><span class="chapter-name">第二章 共产党宣言</span></summary>
+              <div class="chapter-body"><p>镜头推入窗口，羽毛笔落纸，《共产党宣言》白皮书在红底上凭空升起，黑色手部剪影伸出食指指向封面。随后街景展开，人物高举白书行走于鹅卵石街道，书封黑字溶解为齿轮轮廓。这一段对应马克思主义的诞生与传播，白书从“被写”到“被举起”，象征理论走向群众。</p></div>
+            </details>
+
+            <details class="chapter">
+              <summary><span class="chapter-num">03</span><span class="chapter-name">第三章 资本论与列宁主义</span></summary>
+              <div class="chapter-body"><p>齿轮啮合，宽檐帽人物将红色纸片送入齿轮，纸片被挤压成红色拖焰冲出画面，接上战舰主炮的炮焰；炮焰中心的黄色五角星脱落，化作星火坠入煤油灯罩。齿轮对应《资本论》对资本运动的剖析，战舰与星火对应列宁主义在帝国主义时代的突破，两段用“红色拖焰—星火”完成转场。</p></div>
+            </details>
+
+            <details class="chapter">
+              <summary><span class="chapter-num">04</span><span class="chapter-name">第四章 毛泽东思想</span></summary>
+              <div class="chapter-body"><p>红黑版画风里，人物俯身持红笔书写，煤油灯罩内亮着黄色五角星。镜头从灯移到手，再推近指尖，红笔顿点放大为一枚红色指纹。灯是星火的落点，笔是书写的继续，指纹则把“理论”压进“实践”的痕迹里。这一段对应毛泽东思想在中国革命实践中的形成。</p></div>
+            </details>
+
+            <details class="chapter">
+              <summary><span class="chapter-num">05</span><span class="chapter-name">第五章 改革开放</span></summary>
+              <div class="chapter-body"><p>白色手指按在横板上，红色指纹成形；镜头从指纹纹路微微拉远，白色横板延展为地平线，上海陆家嘴楼群从线中升起。指纹是改革开放留下的实践印记——改革不是抽象口号，而是一次次具体的、可触摸的制度调整与发展选择；横板变地平线、楼群从线中生长，象征改革开放把“纸面上的设想”变成了“地面上的现实”。</p></div>
+            </details>
+
+            <details class="chapter">
+              <summary><span class="chapter-num">06</span><span class="chapter-name">第六章 中国特色社会主义新时代</span></summary>
+              <div class="chapter-body"><p>楼群在地平线上定格，运载火箭从楼群后方穿出、垂直升空。火箭是新时代向上生长的力量，也是“中国式现代化”的视觉收束。全片在红色背景中结束，对应中国特色社会主义进入新时代的当代实践。</p></div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- 第 3 屏：理论脉络（横向时间轴）                              -->
+    <!-- ============================================================ -->
+    <section id="theory" class="screen theory">
+      <div class="theory-bg-word" id="theoryBgWord" aria-hidden="true">MARXISM</div>
+
+      <div class="section-head reveal">
+        <h2 class="section-title">理论脉络</h2>
+        <p class="section-sub">THEORETICAL LINEAGE</p>
+      </div>
+
+      <div class="timeline reveal">
+        <!-- 横向时间轴节点 -->
+        <div class="timeline-track" id="timelineTrack">
+          <button class="timeline-node active" data-index="0">
+            <span class="node-dot"></span>
+            <span class="node-year">1920s</span>
+            <span class="node-name">马克思主义传入中国</span>
+          </button>
+          <button class="timeline-node" data-index="1">
+            <span class="node-dot"></span>
+            <span class="node-year">1940s</span>
+            <span class="node-name">毛泽东思想</span>
+          </button>
+          <button class="timeline-node" data-index="2">
+            <span class="node-dot"></span>
+            <span class="node-year">1978</span>
+            <span class="node-name">邓小平理论</span>
+          </button>
+          <button class="timeline-node" data-index="3">
+            <span class="node-dot"></span>
+            <span class="node-year">2000</span>
+            <span class="node-name">“三个代表”重要思想</span>
+          </button>
+          <button class="timeline-node" data-index="4">
+            <span class="node-dot"></span>
+            <span class="node-year">2003</span>
+            <span class="node-name">科学发展观</span>
+          </button>
+          <button class="timeline-node" data-index="5">
+            <span class="node-dot"></span>
+            <span class="node-year">2017</span>
+            <span class="node-name">习近平新时代中国特色社会主义思想</span>
+          </button>
+        </div>
+
+        <!-- 当前节点详情 -->
+        <div class="timeline-detail card" id="timelineDetail">
+          <p class="detail-en">MARXISM IN CHINA</p>
+          <h3 class="detail-name">马克思主义传入中国</h3>
+          <p class="detail-line"><strong>核心命题：</strong>十月革命一声炮响，给中国送来了马克思列宁主义。</p>
+          <p class="detail-line"><strong>哲学解读：</strong>理论不会自动落地。马克思主义传入中国，首先遇到的是“中国向何处去”的现实问题。正是旧民主主义革命的反复失败，使先进知识分子认识到，只有用新的世界观重新审视中国社会，才能找到出路。这是实践对理论的“召唤”，也是理论对实践的“回应”。</p>
+        </div>
+
+        <!-- 页码导航 -->
+        <div class="pager">
+          <button class="pager-btn" id="pagerPrev" aria-label="上一个节点">‹</button>
+          <span class="pager-num"><span id="pagerCurrent">01</span><span class="pager-slash">/</span>06</span>
+          <button class="pager-btn" id="pagerNext" aria-label="下一个节点">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- 第 4 屏：上海印记（缩略图导航 + 图文卡片）                    -->
+    <!-- ============================================================ -->
+    <section id="shanghai" class="screen shanghai">
+      <div class="section-head reveal">
+        <h2 class="section-title">上海印记</h2>
+        <p class="section-sub">SHANGHAI TRACES</p>
+      </div>
+
+      <div class="shanghai-grid">
+        <!-- 左侧：地标缩略图导航 -->
+        <div class="landmark-thumbs reveal">
+          <button class="thumb active" data-index="0">
+            <img src="中共一大.jpg" alt="中共一大会址">
+            <span class="thumb-name">中共一大会址</span>
+          </button>
+          <button class="thumb" data-index="1">
+            <img src="又新印刷所.png" alt="又新印刷所">
+            <span class="thumb-name">又新印刷所</span>
+          </button>
+          <button class="thumb" data-index="2">
+            <img src="渔阳里.png" alt="渔阳里">
+            <span class="thumb-name">渔阳里</span>
+          </button>
+          <button class="thumb" data-index="3">
+            <img src="中共二大.png" alt="中共二大会址">
+            <span class="thumb-name">中共二大会址</span>
+          </button>
+          <button class="thumb" data-index="4">
+            <img src="龙华.png" alt="龙华烈士陵园">
+            <span class="thumb-name">龙华烈士陵园</span>
+          </button>
+          <button class="thumb" data-index="5">
+            <img src="鲁迅纪念馆.png" alt="鲁迅纪念馆">
+            <span class="thumb-name">鲁迅纪念馆</span>
+          </button>
+        </div>
+
+        <!-- 右侧：当前地标图文卡片 -->
+        <div class="landmark-card card reveal" id="landmarkCard">
+          <div class="landmark-img-wrap">
+            <img id="landmarkImg" src="中共一大.jpg" alt="中共一大会址">
+          </div>
+          <h3 id="landmarkName">中共一大会址</h3>
+          <p class="landmark-sub" id="landmarkSub">兴业路 76 号</p>
+          <p class="landmark-desc" id="landmarkDesc">1921 年 7 月，中国共产党第一次全国代表大会在此开幕，13 名代表代表全国 50 多名党员，通过了党的第一个纲领，选举产生中央局。石库门建筑、青红砖外墙、黑漆大门，如今仍保持着当年的格局。这里是党的诞生地，也是马克思主义中国化进程的起点——理论要改变中国，首先需要一个能够承担这一任务的组织力量。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- 第 5 屏：时政链接                                            -->
+    <!-- ============================================================ -->
+    <section id="news" class="screen news">
+      <div class="section-head reveal">
+        <h2 class="section-title">时政链接</h2>
+        <p class="section-sub">CURRENT AFFAIRS</p>
+      </div>
+
+      <div class="news-grid">
+        <!-- 短评一 -->
+        <article class="card news-card reveal">
+          <span class="news-tag">01</span>
+          <h3 class="news-title">习近平文化思想的上海实践</h3>
+          <p class="news-sub">从“红色资源”到“文化主体性”</p>
+          <p class="news-summary">上海正在把红色文化资源从“保护对象”转化为“文化主体性”的建构材料。这一转化，可以用实践观来理解。</p>
+          <button class="news-toggle" aria-expanded="false">阅读全文 <span class="news-toggle-icon">＋</span></button>
+          <div class="news-body">
+            <p>上海拥有中共一大会址、渔阳里、龙华烈士陵园等密集的红色地标，近年来围绕“党的诞生地”推出了一系列保护与传播工程。如果只把这些工程理解为“修缮老房子、办展览”，就低估了它们的理论意义。</p>
+            <p>从马克思主义实践观来看，红色资源的价值不在于建筑本身，而在于它能否参与当代人的精神建构。当一位青年走进一大会址，他面对的不只是一栋石库门房子，而是一个“理论如何转化为组织行动”的历史现场。上海近年来推动的“红色文化进课堂”“建筑可阅读”等实践，本质上是在做一件事：让历史现场重新成为实践教育的场所，而不是被封存的展品。</p>
+            <p>习近平文化思想强调“文化主体性”，其哲学根基在于：一个民族的文化自觉，不能靠外在的灌输，只能通过自身的实践来生成。上海红色资源的活化利用，正是这种“实践生成”的具体形态——不是告诉人们“你应该信仰什么”，而是让人们走进现场，在空间中感受历史的选择如何发生。理论要说服人，最终靠的是实践的说服力。</p>
+          </div>
+        </article>
+
+        <!-- 短评二 -->
+        <article class="card news-card reveal">
+          <span class="news-tag">02</span>
+          <h3 class="news-title">新质生产力与“十五五”开局</h3>
+          <p class="news-sub">矛盾分析法的一个应用</p>
+          <p class="news-summary">2026 年是“十五五”开局之年，新质生产力成为经济工作的关键词。用矛盾分析法看，这背后是“新旧动能”这对矛盾的转化过程。</p>
+          <button class="news-toggle" aria-expanded="false">阅读全文 <span class="news-toggle-icon">＋</span></button>
+          <div class="news-body">
+            <p>2026 年中央经济工作会议指出，我国经济“动能向新、结构向优态势更趋明显，新质生产力引领带动作用增强”，同时强调“不能一哄而上、跟风冒进，更不能喜新厌旧、把传统产业优势丢掉”。这段话本身就是矛盾分析法的运用。</p>
+            <p>矛盾分析法要求区分主要矛盾和矛盾的主要方面，同时不忽视矛盾的次要方面。新质生产力代表的是矛盾的主要方面——它决定经济发展的方向和质量；但传统产业不是“次要矛盾”可以简单抛弃的对象，它是矛盾统一体中仍然发挥支撑作用的一方。习近平总书记所说“传统的既有优势不能丢”，正是对矛盾统一体内部关系的准确把握。</p>
+            <p>把这一方法延伸到个人层面，同样成立。学习新理论、新方法，不意味着抛弃已有的知识结构；关键是在新旧之间建立转化关系，而不是做简单的替代选择。马克思主义中国化的历史反复证明：理论的生命力，恰恰在于它能够与既有的实践传统发生化学反应，而不是推倒重来。</p>
+          </div>
+        </article>
+
+        <!-- 短评三 -->
+        <article class="card news-card reveal">
+          <span class="news-tag">03</span>
+          <h3 class="news-title">共同富裕的“共同”二字</h3>
+          <p class="news-sub">从“物质”到“人的全面发展”</p>
+          <p class="news-summary">共同富裕不是平均主义，也不是单纯的收入分配问题。它的哲学根基，是对“人”的理解从“经济人”向“全面发展的人”的拓展。</p>
+          <button class="news-toggle" aria-expanded="false">阅读全文 <span class="news-toggle-icon">＋</span></button>
+          <div class="news-body">
+            <p>共同富裕常被简化为“分蛋糕”的问题，但这一理解遗漏了“共同”二字的深层含义。习近平总书记指出，共同富裕“是人民群众物质生活和精神生活都富裕，不是少数人的富裕，也不是整齐划一的平均主义”。</p>
+            <p>从唯物史观来看，人的发展状况取决于社会关系的性质。如果共同富裕只停留在收入层面，而不触及教育、医疗、文化等“人的发展条件”的改善，那么它仍然是一种片面的富裕。新时代共同富裕的逻辑起点，正在从“以生产制度变革为中心”转向“以人的全面发展为中心”。这意味着，“共同”不仅指分配结果的共享，更指发展机会的共享、能力提升的共享、精神生活的共享。</p>
+            <p>这一转向与马克思主义关于“自由人的联合体”的设想是一致的。马克思所理解的解放，不是把人变成整齐划一的单位，而是让每个人获得充分发展的条件。共同富裕的“共同”，最终指向的是这种条件的社会性建构。理解这一点，就能理解为什么上海在推进城市更新、旧区改造时，不只算经济账，还要算“人的账”。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ 页脚（极简，不单独占一屏） ============ -->
+  <footer class="footer">
+    <p class="footer-title">红源·新生</p>
+    <p class="footer-note">马克思主义基本原理概论实践教学作品</p>
+    <p class="footer-copyright">COPYRIGHT © 谢昕辰 250206343B</p>
+    <button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
